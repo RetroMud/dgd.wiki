@@ -1,5 +1,5 @@
 Welcome!
 
-This is the public repository of all our work where it pertains to DGD.
+Players are welcome to contribute as we add public feature requests; please also look at the main repository as we want to be a good member of the community and where possible help the upstream project.
 
-Players are welcome to help with public features as they have nothing to do with actual in-game content and all additions to the DGD source are covered under the AGPL v3.
+This repository only covers the game driver aspects; the actual in-game content and mudlib will not be posted here.
